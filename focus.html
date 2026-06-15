@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus App</title>
+  <link rel="stylesheet" href="focus.css" />
+</head>
+<body>
+
+  <div class="hero">
+    <p class="label">Design</p>
+    <h1 class="headline">Designed for focus,<br />built for humans.</h1>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="card-wrapper">
+    <div class="card">
+
+      <div class="card-header">
+        <h2 class="card-title">Today's Focus</h2>
+        <div class="card-meta">
+          <span class="today-date" id="today-date"></span>
+          <span class="task-counter" id="task-counter"></span>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="task-list" id="task-list"></div>
+      <p class="empty-state" id="empty-state" style="display:none;">
+        할일이 없습니다. 아래에서 추가해보세요!
+      </p>
+
+      <form class="add-task-form" id="add-form">
+        <input
+          type="text"
+          class="add-task-input"
+          id="add-input"
+          placeholder="새 할일 추가..."
+          maxlength="80"
+          autocomplete="off"
+        />
+        <button type="submit" class="add-task-btn" aria-label="추가">+</button>
+      </form>
+
+    </div>
+  </div>
+
+  <script src="focus.js"></script>
+</body>
+</html>
